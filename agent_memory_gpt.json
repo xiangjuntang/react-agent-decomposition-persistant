@@ -1,0 +1,10 @@
+{
+    "question_trace": [
+        "How did sales vary between Q1 and Q2 of 2024 in percentage and amount?",
+        "How did sales vary between Q1 and Q2 of 2024 in percentage and amount?"
+    ],
+    "answer_trace": [
+        "Sales in Q2 of 2024 were 17200, which is 11700 more than the 5500 in Q1. This represents a 200% increase from Q1 to Q2.",
+        "Sales in Q2 of 2024 were 17200, which is 11700 more than the 5500 in Q1. This represents a 200% increase from Q1 to Q2."
+    ]
+}
